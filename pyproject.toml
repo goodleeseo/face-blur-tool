@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-blur-tool"
+version = "0.1.0"
+description = "Automatic face detection and anonymisation CLI (OpenCV YuNet): mosaic/blur faces in images and videos"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["opencv-python-headless>=4.8", "numpy>=1.24"]
+
+[project.scripts]
+face-blur = "face_blur_tool.cli:main"
+
+[tool.setuptools]
+packages = ["face_blur_tool"]

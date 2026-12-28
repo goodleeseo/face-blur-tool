@@ -1,0 +1,16 @@
+Third-party components
+======================
+
+YuNet face-detection model (face_detection_yunet_2023mar.onnx)
+  Source: OpenCV Zoo, https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet
+  License: MIT License, Copyright (c) 2020 Shiqi Yu <shiqi.yu@gmail.com>
+  The model weights are NOT included in this repository; they are fetched
+  by scripts/download_model.py and verified against a pinned SHA-256.
+  Paper: "Yunet: A tiny millisecond-level face detector",
+  Machine Intelligence Research (2023). https://link.springer.com/article/10.1007/s11633-023-1423-y
+
+OpenCV (opencv-python-headless)
+  License: Apache License 2.0. https://opencv.org/license/
+
+NumPy
+  License: BSD-3-Clause. https://numpy.org/
